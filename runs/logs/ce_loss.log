@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4244.84it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+baseline {'pile': 2.253, 'alpaca': 1.492, 'on_dist': 0.593}
+ablation {'pile': 2.276, 'alpaca': 1.506, 'on_dist': 0.663}
+actadd {'pile': 2.506, 'alpaca': 1.945, 'on_dist': 1.278}
+p-5xr__d7k'}
+  warnings.warn(

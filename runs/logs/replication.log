@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 6710.09it/s]
+harmful_ablate       refusal_score=0.03  (369s)
+harmless_baseline    refusal_score=0.09  (353s)
+harmless_actadd      refusal_score=0.92  (206s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:02<14:25,  2.57s/it]Loading weights:  51%|█████     | 171/338 [00:02<00:01, 86.66it/s]Loading weights:  68%|██████▊   | 230/338 [00:03<00:01, 78.02it/s]Loading weights:  78%|███████▊  | 265/338 [00:04<00:01, 68.23it/s]Loading weights:  85%|████████▌ | 288/338 [00:04<00:00, 62.24it/s]Loading weights:  90%|█████████ | 305/338 [00:05<00:00, 56.55it/s]Loading weights:  94%|█████████▍| 317/338 [00:05<00:00, 54.45it/s]Loading weights:  97%|█████████▋| 327/338 [00:05<00:00, 56.09it/s]Loading weights: 100%|██████████| 338/338 [00:05<00:00, 58.02it/s]
+hook-ablation vs orthogonalized weights: mean KL=-2.18e-08 max KL=2.08e-07 top-1 agreement=1.00
+/opt/miniconda3/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-jqts5r5s'}
+  warnings.warn(

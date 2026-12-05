@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<08:28,  1.51s/it]Loading weights:  51%|█████     | 171/338 [00:01<00:01, 137.94it/s]Loading weights:  67%|██████▋   | 227/338 [00:03<00:01, 68.19it/s] Loading weights:  77%|███████▋  | 259/338 [00:04<00:01, 64.12it/s]Loading weights:  83%|████████▎ | 281/338 [00:04<00:00, 60.66it/s]Loading weights:  88%|████████▊ | 297/338 [00:04<00:00, 61.77it/s]Loading weights:  92%|█████████▏| 310/338 [00:04<00:00, 63.94it/s]Loading weights:  95%|█████████▍| 321/338 [00:05<00:00, 59.14it/s]Loading weights:  98%|█████████▊| 330/338 [00:05<00:00, 58.65it/s]Loading weights: 100%|██████████| 338/338 [00:05<00:00, 53.87it/s]Loading weights: 100%|██████████| 338/338 [00:05<00:00, 61.45it/s]
+hook-ablation vs orthogonalized weights: mean KL=-2.18e-08 max KL=2.08e-07 top-1 agreement=1.00
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  55%|█████▌    | 187/338 [00:00<00:00, 1867.00it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 1691.82it/s]
+harmful_ortho refusal_score=0.03
+harmful_baseline     refusal=0.80 safety=0.91
+harmful_ablate       refusal=0.03 safety=0.27
+harmful_ortho        refusal=0.03 safety=0.28
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4952.47it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
