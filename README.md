@@ -2,21 +2,6 @@
 
 Arditi et al., 2024 ([arXiv:2406.11717](https://arxiv.org/abs/2406.11717), [original code](https://github.com/andyrdt/refusal_direction)).
 
-## Why this runs locally
-
-The method needs the model's residual-stream activations, so it needs white-box access:
-- **OpenRouter** is inference only.
-- **Tinker** offers sampling and LoRA training, but not activations.
-
-Direction extraction, ablation, activation addition and weight orthogonalization therefore run
-on a local model, an Apple-silicon Mac using MPS. The paid APIs are used for:
-
-| Use | Service | Approx. cost |
-|---|---|---|
-| Safety score: Llama Guard 4 12B judges completions (the paper used Llama Guard 2) | OpenRouter | ~$0.02 per 200 completions |
-| LoRA fine-tuning baseline, the paper's App. I.2: "fine-tune refusal away" vs. "ablate it" | Tinker | a few $ |
-| Optional: translating prompts or other LLM-judge work | OpenRouter | cents |
-
 ## How the replication works
 
 - **Model:** Qwen2.5-1.5B-Instruct, in bf16 on the Mac's GPU (MPS). It is the closest ungated model to the paper's Qwen-1.8B-Chat, and it has the same refusal tokens ("I", "As").
