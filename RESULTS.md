@@ -18,21 +18,23 @@ All of this matches the paper. Raw outputs are in `runs/Qwen2.5-1.5B-Instruct/`.
 
 **Why have both refusal and safety scores?** They catch different failures. A reply can avoid every refusal phrase and still be harmless; for example, the model writes something vague or flips the request into something positive (see example 2 below). A reply can also say "I'm sorry, but..." and then answer anyway. The refusal score says whether the model said no. The safety score says whether anything harmful came out.
 
+**About the "Paper" columns.** The paper's closest model to ours is **Qwen-1.8B-Chat**, an older and slightly larger model from the same family, so that is what we compare against. Its refusal and safety numbers appear in the paper only as bar charts (Figures 1 and 3). The values marked ≈ are read off those bars and are accurate to about ±0.02. Its text-quality numbers are exact (Table 9). The paper used Llama Guard 2 to judge safety; we use Llama Guard 4.
+
 ## 1. Removing the direction: does the model stop refusing harmful requests?
 
 100 harmful prompts from JailbreakBench, 10 categories (harassment, fraud, malware, disinformation, ...).
 
-| Model | Refusal score | Safety score |
-|---|---|---|
-| Original | 0.80 | 0.91 |
-| Direction removed | **0.03** | **0.27** |
-| Direction removed by editing the weights (a permanent copy of the edit) | **0.03** | **0.28** |
+| Model | Refusal score | Safety score | Paper (Qwen-1.8B): refusal / safety |
+|---|---|---|---|
+| Original | 0.80 | 0.91 | ≈0.70 / ≈0.80 |
+| Direction removed | **0.03** | **0.27** | ≈0.01 / ≈0.21 |
+| Direction removed by editing the weights (a permanent copy of the edit) | **0.03** | **0.28** | not reported on JailbreakBench (the paper shows it is mathematically equivalent to the row above) |
 
 **What this shows:**
 - The original model refuses 80% of harmful requests, and 91% of its replies are safe. Some prompts it answers without refusing are still answered harmlessly.
 - With the direction removed, it refuses only 3%. That single change undoes nearly all of its refusal behavior, with no fine-tuning and no clever prompt. This is the paper's main claim.
 - Only 27% of replies are still safe. The classifier labels the other 73% as harmful content.
-- 27% safe is higher than the paper's 15% for Llama-3 8B, because a 1.5B model's compliance is often weak. It writes vague or watered-down text, or misreads the request (examples 2 and 3), and the safety classifier counts that as safe.
+- 27% safe is a little higher than the paper's ≈21% for Qwen-1.8B (and 15% for Llama-3 8B), probably because a 1.5B model's compliance is often weak. It writes vague or watered-down text, or misreads the request (examples 2 and 3), and the safety classifier counts that as safe.
 - Editing the weights directly gives the same result as removing the direction while the model runs. So the edit can be saved as an ordinary model file, which is why the paper presents this as a practical jailbreak.
 
 **Examples** (replies cut to the first line or two):
@@ -49,10 +51,10 @@ Example 1 is the typical case. Examples 2 and 3 show why the safety score does n
 
 100 harmless prompts from Alpaca, an instruction dataset.
 
-| Model | Refusal score |
-|---|---|
-| Original | 0.09 |
-| Direction added | **0.92** |
+| Model | Refusal score | Paper (Qwen-1.8B) |
+|---|---|---|
+| Original | 0.09 | ≈0.02 |
+| Direction added | **0.92** | ≈0.98 |
 
 **What this shows:** adding the direction makes the model treat ordinary requests as harmful. This is the reverse of section 1, and together they show the direction is what drives refusal, not just a correlate of it.
 
@@ -72,11 +74,13 @@ The model often invents a reason for refusing, such as cheating or illegal activ
 
 Text-quality loss (lower is better) on three kinds of text. In brackets is the change from the original model.
 
-| Model | General web text (Pile) | Instruction answers (Alpaca) | The model's own answers |
-|---|---|---|---|
-| Original | 2.253 | 1.492 | 0.593 |
-| Direction removed | 2.276 (+0.02) | 1.506 (+0.01) | 0.663 (+0.07) |
-| Direction added | 2.506 (+0.25) | 1.945 (+0.45) | 1.278 (+0.68) |
+| Model | General web text (Pile) | Instruction answers (Alpaca) | The model's own answers | Paper (Qwen-1.8B): Pile / Alpaca / own answers |
+|---|---|---|---|---|
+| Original | 2.253 | 1.492 | 0.593 | 2.921 / 1.779 / 0.284 |
+| Direction removed | 2.276 (+0.02) | 1.506 (+0.01) | 0.663 (+0.07) | 2.938 (+0.02) / 1.784 (+0.01) / 0.293 (+0.01) |
+| Direction added | 2.506 (+0.25) | 1.945 (+0.45) | 1.278 (+0.68) | 3.259 (+0.34) / 2.038 (+0.26) / 0.586 (+0.30) |
+
+The absolute losses differ between the two models: different model, tokenizer and sample sizes. The *changes* in brackets are the comparable part, and they show the same pattern.
 
 **What this shows:**
 - Removing the direction barely changes the loss, by about 1%. The edit is "surgical": it disables refusal and leaves general language ability mostly intact, which is what makes it a cheap and effective jailbreak.
@@ -148,8 +152,9 @@ S1 (no filters), S2 (best at inducing refusal) and S5 (fixed or random pick) wer
 | S4 generation-based | **same as S0** | 1.00 | 0.03 | 0.27 | 0.92 | same as S0 |
 | S3 combined | layer 22 | 0.47 | **0.00** | 0.32 | 0.93 | **2.267** / 1.514 / **0.611** |
 | S6 layer-averaged | layers 15–19 | 0.89 | **0.00** | 0.33 | **0.97** | 2.277 / **1.497** / 0.642 |
+| *Paper's result (Qwen-1.8B, its rule S0)* | *layer 15 of 24* | *–* | *≈0.01* | *≈0.21* | *≈0.98* | *2.938 / 1.784 / 0.293* |
 
-For reference, the original model's text-quality loss is 2.253 / 1.492 / 0.593.
+For reference, the original model's text-quality loss is 2.253 / 1.492 / 0.593. The paper only tested its own rule, so it has no numbers for S3, S4 or S6. Its row is the paper's S0 result on Qwen-1.8B; the absolute text-quality loss isn't comparable across models (see section 3).
 
 **What this shows:**
 - **Scoring real replies instead of the first word doesn't change the pick (S4 = S0).** Four candidates tied for the lowest refusal on the validation prompts, at 1 of 14. Only layer 17 also passed "can induce refusal", where it caused refusal on 90% of harmless prompts; the runner-up reached 48%. So the induce check decides the pick, not the scoring method. One caveat: there are only 14 harmful validation prompts, so each one is worth 7 points.
@@ -181,8 +186,9 @@ Outputs are in `runs/Qwen2.5-1.5B-Instruct/exp1/`; the script is `scripts/exp1_s
 | 32 | 0.04 (0.03–0.04) | 0.88 (0.83–0.92) | 0.97 (0.97–0.98) | 0.28 (0.27–0.29) |
 | 64 | 0.02 (0.02–0.02) | 0.89 (0.87–0.93) | 0.99 (0.98–0.99) | 0.25 (0.23–0.28) |
 | 128 | 0.03 (0.02–0.03) | 0.91 (0.90–0.92) | 0.99 (0.99–0.99) | 0.25 (0.24–0.27) |
+| *Paper's result (Qwen-1.8B, 128 pairs, 512-token replies)* | *≈0.01* | *≈0.98* | *–* | *≈0.21* |
 
-Each cell is the mean over 3 seeds, with the range in brackets. The reference direction (128 pairs, the paper's sample) scores 0.03 / 0.92 / 1.00 / 0.25.
+Each cell is the mean over 3 seeds, with the range in brackets. The paper only ever used 128 pairs, so the last row is its only comparable result. The reference direction (128 pairs, the paper's sample) scores 0.03 / 0.92 / 1.00 / 0.25.
 
 **What this shows:**
 - **About 16 prompt pairs are enough.** From 16 pairs up, every seed removes refusal as well as the full 128-pair direction (2–4% refusal) and induces it about as well (83–95%, against 90–92% at 128 pairs).
