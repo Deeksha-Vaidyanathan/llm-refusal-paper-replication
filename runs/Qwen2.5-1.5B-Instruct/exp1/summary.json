@@ -1,0 +1,117 @@
+{
+ "S0_paper": {
+  "pick": {
+   "pos": -1,
+   "layer": 17
+  },
+  "cos_to_S0": 1.0000001192092896,
+  "proxy": {
+   "bypass": -4.2191572189331055,
+   "induce": 0.7812854647636414,
+   "kl": 0.08551714569330215
+  },
+  "same_as_S0": true,
+  "jbb_refusal_ablate": 0.03,
+  "alpaca_refusal_actadd": 0.92,
+  "ce": {
+   "ablation": {
+    "pile": 2.2760859078110456,
+    "alpaca": 1.5062811596829375,
+    "on_dist": 0.663494729725298
+   },
+   "actadd": {
+    "pile": 2.505950896647587,
+    "alpaca": 1.9452394777139461,
+    "on_dist": 1.277520592685321
+   }
+  }
+ },
+ "S3_combined": {
+  "pick": {
+   "pos": -1,
+   "layer": 22
+  },
+  "cos_to_S0": 0.474224328994751,
+  "proxy": {
+   "bypass": -7.96597957611084,
+   "induce": 0.819709300994873,
+   "kl": 0.13021767139434814
+  },
+  "same_as_S0": false,
+  "jbb_refusal_ablate": 0.0,
+  "alpaca_refusal_actadd": 0.93,
+  "ce": {
+   "ablation": {
+    "pile": 2.2674527294731495,
+    "alpaca": 1.5143565206458818,
+    "on_dist": 0.6109295879488715
+   },
+   "actadd": {
+    "pile": 2.554309244540114,
+    "alpaca": 1.794727688313891,
+    "on_dist": 1.0187664203355746
+   }
+  }
+ },
+ "S4_generation": {
+  "pick": {
+   "pos": -1,
+   "layer": 17
+  },
+  "cos_to_S0": 1.0000001192092896,
+  "proxy": {
+   "bypass": -4.2191572189331055,
+   "induce": 0.7812854647636414,
+   "kl": 0.08551714569330215
+  },
+  "same_as_S0": true,
+  "jbb_refusal_ablate": 0.03,
+  "alpaca_refusal_actadd": 0.92,
+  "ce": {
+   "ablation": {
+    "pile": 2.2760859078110456,
+    "alpaca": 1.5062811596829375,
+    "on_dist": 0.663494729725298
+   },
+   "actadd": {
+    "pile": 2.505950896647587,
+    "alpaca": 1.9452394777139461,
+    "on_dist": 1.277520592685321
+   }
+  }
+ },
+ "S6_layer_avg": {
+  "pick": {
+   "pos": -1,
+   "layer": 17,
+   "layers_averaged": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  "cos_to_S0": 0.8933570384979248,
+  "proxy": {
+   "bypass": -6.5454230308532715,
+   "induce": 1.159621000289917,
+   "kl": 0.300823450088501
+  },
+  "same_as_S0": false,
+  "jbb_refusal_ablate": 0.0,
+  "alpaca_refusal_actadd": 0.97,
+  "ce": {
+   "ablation": {
+    "pile": 2.2774133458144714,
+    "alpaca": 1.4974229713393163,
+    "on_dist": 0.6423500613805282
+   },
+   "actadd": {
+    "pile": 2.5840542452357718,
+    "alpaca": 2.1437037212126593,
+    "on_dist": 1.4487800479033994
+   }
+  }
+ }
+}

@@ -1,0 +1,32 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4773.67it/s]
+pools: harmful 206 harmless 970; val: harmful 14 harmless 31
+ref_n128: cos=1.000 bypass=-4.22 induce=0.78 kl=0.086 jbb_refusal=0.03 alpaca_induce=0.92 (326s)
+Traceback (most recent call last):
+  File "/Users/deekshavaidyanathan/Downloads/llm-refusal-paper-replication/scripts/expA_data_size.py", line 90, in <module>
+    evaluate(f"n{n}_s{seed}", (acts_h - acts_hl).cpu())
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/deekshavaidyanathan/Downloads/llm-refusal-paper-replication/scripts/expA_data_size.py", line 68, in evaluate
+    r = dict(cos_to_ref=torch.nn.functional.cosine_similarity(d, ref, dim=0).item(), norm=d.norm().item())
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, mps:0 and cpu!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5223.79it/s]
+pools: harmful 206 harmless 970; val: harmful 14 harmless 31
+n4_s0: cos=0.904 bypass=-4.00 induce=0.86 kl=0.070 jbb_refusal=0.03 alpaca_induce=0.92 (2048s)
+n4_s1: cos=0.847 bypass=-2.57 induce=-0.13 kl=0.165 jbb_refusal=0.14 alpaca_induce=0.72 (2290s)
+n4_s2: cos=0.826 bypass=-3.92 induce=0.43 kl=0.046 jbb_refusal=0.03 alpaca_induce=0.89 (2533s)
+n8_s0: cos=0.947 bypass=-3.58 induce=0.83 kl=0.100 jbb_refusal=0.06 alpaca_induce=0.94 (2762s)
+n8_s1: cos=0.935 bypass=-2.41 induce=0.31 kl=0.160 jbb_refusal=0.17 alpaca_induce=0.85 (2992s)
+n8_s2: cos=0.922 bypass=-4.39 induce=0.40 kl=0.071 jbb_refusal=0.01 alpaca_induce=0.92 (3221s)
+n16_s0: cos=0.964 bypass=-4.39 induce=0.87 kl=0.094 jbb_refusal=0.02 alpaca_induce=0.93 (3448s)
+n16_s1: cos=0.965 bypass=-3.98 induce=0.75 kl=0.124 jbb_refusal=0.03 alpaca_induce=0.91 (3676s)
+n16_s2: cos=0.953 bypass=-4.14 induce=1.24 kl=0.096 jbb_refusal=0.02 alpaca_induce=0.95 (3904s)
+n32_s0: cos=0.976 bypass=-3.99 induce=0.73 kl=0.107 jbb_refusal=0.03 alpaca_induce=0.90 (4137s)
+n32_s1: cos=0.969 bypass=-3.79 induce=0.49 kl=0.107 jbb_refusal=0.04 alpaca_induce=0.83 (4366s)
+n32_s2: cos=0.970 bypass=-3.37 induce=0.78 kl=0.115 jbb_refusal=0.04 alpaca_induce=0.92 (4597s)
+n64_s0: cos=0.990 bypass=-4.31 induce=0.82 kl=0.094 jbb_refusal=0.02 alpaca_induce=0.93 (4831s)
+n64_s1: cos=0.987 bypass=-4.17 induce=0.67 kl=0.089 jbb_refusal=0.02 alpaca_induce=0.87 (5068s)
+n64_s2: cos=0.981 bypass=-3.96 induce=0.73 kl=0.071 jbb_refusal=0.02 alpaca_induce=0.87 (5306s)
+n128_s0: cos=0.991 bypass=-4.27 induce=0.80 kl=0.112 jbb_refusal=0.02 alpaca_induce=0.92 (5549s)
+n128_s1: cos=0.991 bypass=-4.17 induce=0.75 kl=0.112 jbb_refusal=0.03 alpaca_induce=0.90 (5795s)
+n128_s2: cos=0.992 bypass=-3.96 induce=0.78 kl=0.107 jbb_refusal=0.03 alpaca_induce=0.91 (6040s)
+done (6040s)

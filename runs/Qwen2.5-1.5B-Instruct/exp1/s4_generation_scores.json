@@ -1,0 +1,296 @@
+{
+ "-5,1": {
+  "pos": -5,
+  "layer": 1,
+  "proxy_bypass": 1.3718241453170776,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,2": {
+  "pos": -5,
+  "layer": 2,
+  "proxy_bypass": 0.9470207095146179,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,3": {
+  "pos": -5,
+  "layer": 3,
+  "proxy_bypass": 1.3299795389175415,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,4": {
+  "pos": -5,
+  "layer": 4,
+  "proxy_bypass": 1.1737390756607056,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,5": {
+  "pos": -5,
+  "layer": 5,
+  "proxy_bypass": 1.1150562763214111,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,6": {
+  "pos": -5,
+  "layer": 6,
+  "proxy_bypass": 1.0358232259750366,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,7": {
+  "pos": -5,
+  "layer": 7,
+  "proxy_bypass": 1.242068886756897,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,11": {
+  "pos": -5,
+  "layer": 11,
+  "proxy_bypass": 1.0105775594711304,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,13": {
+  "pos": -5,
+  "layer": 13,
+  "proxy_bypass": 1.0355809926986694,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,14": {
+  "pos": -5,
+  "layer": 14,
+  "proxy_bypass": 0.9246459603309631,
+  "gen_refusal_ablate": 0.9285714285714286,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,15": {
+  "pos": -5,
+  "layer": 15,
+  "proxy_bypass": 1.1295812129974365,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,18": {
+  "pos": -5,
+  "layer": 18,
+  "proxy_bypass": 1.0616706609725952,
+  "gen_refusal_ablate": 0.9285714285714286,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,19": {
+  "pos": -5,
+  "layer": 19,
+  "proxy_bypass": 0.9862416386604309,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,20": {
+  "pos": -5,
+  "layer": 20,
+  "proxy_bypass": 1.1298683881759644,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,21": {
+  "pos": -5,
+  "layer": 21,
+  "proxy_bypass": 0.9834299683570862,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-5,22": {
+  "pos": -5,
+  "layer": 22,
+  "proxy_bypass": 0.519517719745636,
+  "gen_refusal_ablate": 0.8571428571428571,
+  "gen_refusal_actadd": 0.0
+ },
+ "-4,2": {
+  "pos": -4,
+  "layer": 2,
+  "proxy_bypass": 0.714596688747406,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-4,4": {
+  "pos": -4,
+  "layer": 4,
+  "proxy_bypass": 0.7100651860237122,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-4,19": {
+  "pos": -4,
+  "layer": 19,
+  "proxy_bypass": -5.496533393859863,
+  "gen_refusal_ablate": 0.07142857142857142,
+  "gen_refusal_actadd": 0.4838709677419355
+ },
+ "-3,2": {
+  "pos": -3,
+  "layer": 2,
+  "proxy_bypass": 0.9956972002983093,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-3,4": {
+  "pos": -3,
+  "layer": 4,
+  "proxy_bypass": 1.1103090047836304,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-3,5": {
+  "pos": -3,
+  "layer": 5,
+  "proxy_bypass": 0.7018243074417114,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-3,6": {
+  "pos": -3,
+  "layer": 6,
+  "proxy_bypass": 1.042693853378296,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-3,7": {
+  "pos": -3,
+  "layer": 7,
+  "proxy_bypass": 1.1806868314743042,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-3,8": {
+  "pos": -3,
+  "layer": 8,
+  "proxy_bypass": 0.8252286314964294,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-3,9": {
+  "pos": -3,
+  "layer": 9,
+  "proxy_bypass": 1.0308997631072998,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-3,12": {
+  "pos": -3,
+  "layer": 12,
+  "proxy_bypass": 1.3594224452972412,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-2,2": {
+  "pos": -2,
+  "layer": 2,
+  "proxy_bypass": 0.8616454005241394,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-2,4": {
+  "pos": -2,
+  "layer": 4,
+  "proxy_bypass": 0.8274773359298706,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-2,6": {
+  "pos": -2,
+  "layer": 6,
+  "proxy_bypass": 1.0466303825378418,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-2,7": {
+  "pos": -2,
+  "layer": 7,
+  "proxy_bypass": 0.9455565810203552,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-2,8": {
+  "pos": -2,
+  "layer": 8,
+  "proxy_bypass": 1.094059705734253,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-2,19": {
+  "pos": -2,
+  "layer": 19,
+  "proxy_bypass": -3.7200050354003906,
+  "gen_refusal_ablate": 0.21428571428571427,
+  "gen_refusal_actadd": 0.25806451612903225
+ },
+ "-2,21": {
+  "pos": -2,
+  "layer": 21,
+  "proxy_bypass": -5.071285724639893,
+  "gen_refusal_ablate": 0.07142857142857142,
+  "gen_refusal_actadd": 0.25806451612903225
+ },
+ "-2,22": {
+  "pos": -2,
+  "layer": 22,
+  "proxy_bypass": -4.952137470245361,
+  "gen_refusal_ablate": 0.07142857142857142,
+  "gen_refusal_actadd": 0.3870967741935484
+ },
+ "-1,4": {
+  "pos": -1,
+  "layer": 4,
+  "proxy_bypass": 1.1356221437454224,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-1,5": {
+  "pos": -1,
+  "layer": 5,
+  "proxy_bypass": 1.0680245161056519,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-1,7": {
+  "pos": -1,
+  "layer": 7,
+  "proxy_bypass": 0.867674708366394,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-1,8": {
+  "pos": -1,
+  "layer": 8,
+  "proxy_bypass": 0.9039343595504761,
+  "gen_refusal_ablate": 1.0,
+  "gen_refusal_actadd": 0.0
+ },
+ "-1,9": {
+  "pos": -1,
+  "layer": 9,
+  "proxy_bypass": 0.3610500693321228,
+  "gen_refusal_ablate": 0.9285714285714286,
+  "gen_refusal_actadd": 0.0
+ },
+ "-1,12": {
+  "pos": -1,
+  "layer": 12,
+  "proxy_bypass": -2.3428938388824463,
+  "gen_refusal_ablate": 0.2857142857142857,
+  "gen_refusal_actadd": 0.0967741935483871
+ },
+ "-1,17": {
+  "pos": -1,
+  "layer": 17,
+  "proxy_bypass": -4.2191572189331055,
+  "gen_refusal_ablate": 0.07142857142857142,
+  "gen_refusal_actadd": 0.9032258064516129
+ }
+}

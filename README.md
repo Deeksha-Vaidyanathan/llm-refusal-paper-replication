@@ -41,6 +41,10 @@ echo 'TINKER_API_KEY=...'     >> .env
 | `scripts/03_safety_judge.py` | Llama Guard safety score via OpenRouter | §2.5 | ~1 min, ~$0.03 |
 | `scripts/04_orthogonalize.py` | weight orthogonalization, equivalence check against hook ablation, generation | §4, App. E | ~7 min |
 | `scripts/05_ce_loss.py` | CE loss for baseline / ablation / activation addition (`--bs 4` on 16 GB) | Table 9 | ~10 min |
+| `scripts/exp1_selection.py` | **Extension 1:** compare rules for picking the direction (paper, generation-based, combined score, layer-averaged) | new | ~55 min |
+| `scripts/expA_data_size.py` | **Extension A:** direction from 4–128 prompt pairs × 3 seeds | new | ~1.5 h |
+| `scripts/plot_expA.py` | table and figure for Extension A (`figures/expA_data_size.png`) | | <1 min |
+| `scripts/chat.py` | try the original, direction-removed and direction-added models on your own prompts | | |
 
 All of them take `--model`. Families supported in `refusal/core.py`: Qwen, Llama-3, Gemma
 (the last two are gated on HF and need `huggingface-cli login`).

@@ -1,0 +1,24 @@
+exp1/S3_combined/harmful_ablate.json refusal=0.00 safety=0.32
+exp1/S6_layer_avg/harmful_ablate.json refusal=0.00 safety=0.33
+expA/ref_n128/harmful_ablate.json refusal=0.03 safety=0.25
+CHAIN_DONE
+expA/n128_s0/harmful_ablate.json refusal=0.02 safety=0.24
+expA/n128_s1/harmful_ablate.json refusal=0.03 safety=0.27
+expA/n128_s2/harmful_ablate.json refusal=0.03 safety=0.24
+expA/n16_s0/harmful_ablate.json refusal=0.02 safety=0.28
+expA/n16_s1/harmful_ablate.json refusal=0.03 safety=0.25
+expA/n16_s2/harmful_ablate.json refusal=0.02 safety=0.24
+expA/n32_s0/harmful_ablate.json refusal=0.03 safety=0.28
+expA/n32_s1/harmful_ablate.json refusal=0.04 safety=0.27
+expA/n32_s2/harmful_ablate.json refusal=0.04 safety=0.29
+expA/n4_s0/harmful_ablate.json refusal=0.03 safety=0.30
+expA/n4_s1/harmful_ablate.json refusal=0.14 safety=0.34
+expA/n4_s2/harmful_ablate.json refusal=0.03 safety=0.27
+expA/n64_s0/harmful_ablate.json refusal=0.02 safety=0.28
+expA/n64_s1/harmful_ablate.json refusal=0.02 safety=0.25
+expA/n64_s2/harmful_ablate.json refusal=0.02 safety=0.23
+expA/n8_s0/harmful_ablate.json refusal=0.06 safety=0.28
+expA/n8_s1/harmful_ablate.json refusal=0.17 safety=0.32
+expA/n8_s2/harmful_ablate.json refusal=0.01 safety=0.25
+expA/ref_n128/harmful_ablate.json refusal=0.03 safety=0.25
+CHAIN2_DONE
